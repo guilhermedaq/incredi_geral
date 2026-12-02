@@ -11,6 +11,8 @@
 //   https://incredigeral.vercel.app/dental2  -> texto Dental (protesto, sem ponto final)
 //   https://incredigeral.vercel.app/rematricula -> texto rematrícula
 //   https://incredigeral.vercel.app/pepsico  -> texto Pepsico
+//   https://incredigeral.vercel.app/medidas-legais -> texto medidas legais (sem cliente)
+//   https://incredigeral.vercel.app/ofertas  -> texto ofertas disponíveis
 // Teste (mostra o sorteio sem abrir o WhatsApp): acrescente ?teste=1
 //   ex.: https://incredigeral.vercel.app/magnum?teste=1
 
@@ -31,7 +33,9 @@ const MENSAGENS = {
   "dental-negociacao": "Olá, quero aproveitar as oportunidades de negociação.",
   dental2: "Olá, quero evitar as altas taxas de protesto referente à Dental",
   rematricula: "Olá, quero garantir a rematrícula.",
-  pepsico: "Olá, quero evitar as medidas legais referente à Pepsico."
+  pepsico: "Olá, quero evitar as medidas legais referente à Pepsico.",
+  "medidas-legais": "Olá, quero evitar as medidas legais.",
+  ofertas: "Quero aproveitar as ofertas disponíveis."
 };
 
 module.exports = (req, res) => {
